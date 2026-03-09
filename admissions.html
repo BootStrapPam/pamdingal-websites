@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APIIS Counseling School | Admissions</title>
+    <meta name="description" content="Apply to APIIS Counseling School through our admissions form." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">APIIS Counseling School</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <nav>
+          <ul id="site-menu" class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a class="active" href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero section">
+        <div class="container">
+          <p class="eyebrow">Admissions</p>
+          <h1>Apply for enrollment in your preferred counseling class.</h1>
+          <p class="lead">
+            Fill out the application form below. Our admissions team will contact you with the next
+            steps.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container form-layout">
+          <form id="admissions-form" class="admissions-form" novalidate>
+            <div class="field-grid">
+              <label>
+                Full Name
+                <input type="text" name="fullName" required />
+              </label>
+              <label>
+                Email Address
+                <input type="email" name="email" required />
+              </label>
+              <label>
+                Phone Number
+                <input type="tel" name="phone" required />
+              </label>
+              <label>
+                Country
+                <input type="text" name="country" required />
+              </label>
+            </div>
+
+            <fieldset>
+              <legend>Select Class(es)</legend>
+              <div class="check-grid">
+                <label><input type="checkbox" name="program" value="Crisis Counseling" /> Crisis Counseling</label>
+                <label><input type="checkbox" name="program" value="Children's Counselling" /> Children's Counselling</label>
+                <label><input type="checkbox" name="program" value="Teenage Counseling" /> Teenage Counseling</label>
+                <label><input type="checkbox" name="program" value="Adult Counseling" /> Adult Counseling</label>
+                <label><input type="checkbox" name="program" value="Family Counseling" /> Family Counseling</label>
+                <label><input type="checkbox" name="program" value="Trauma-Informed Practice" /> Trauma-Informed Practice</label>
+              </div>
+            </fieldset>
+
+            <label>
+              Message (Optional)
+              <textarea name="message" rows="4" placeholder="Share your study goals or questions"></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Submit Application</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <aside class="highlight-card">
+            <h2>Admissions Process</h2>
+            <ol>
+              <li>Submit your online application.</li>
+              <li>Admissions review and email confirmation.</li>
+              <li>Class placement and enrollment guidance.</li>
+            </ol>
+            <p>
+              Need help before applying? Visit the <a href="contact.html">Contact page</a> and our
+              team will assist you.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>&copy; <span id="year"></span> APIIS Counseling School. All rights reserved.</p>
+        <p>Preparing counselors for real-world care.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
